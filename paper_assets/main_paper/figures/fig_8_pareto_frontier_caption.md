@@ -1,0 +1,1 @@
+**Figure 8**: Scatter plot comparing energy consumption vs. event miss rate. The proposed method (Config D) represents a Pareto-optimal operating point when energy efficiency, event detection, and privacy are considered jointly.

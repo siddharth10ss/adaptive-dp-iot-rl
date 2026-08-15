@@ -1,0 +1,15 @@
+[
+    {
+        "run_id": "run_1785679650_2824",
+        "experiment": "Experiment 3",
+        "seed": 42,
+        "timestamp": "2026-08-02T19:37:30.207578",
+        "configuration": {
+            "alpha": 0.1,
+            "gamma": 0.9,
+            "epsilon_greedy_init": 0.1,
+            "epsilon_decay": 0.9995,
+            "epochs": 500
+        }
+    }
+]

@@ -1,0 +1,27 @@
+Figure,Method_or_Config,Plotted_Metric,Plotted_Value,Corresponding_Table_Value,Status
+Figure 4 Panel A,Expected SARSA,Energy Mean,18402.0,18402.0,PASSED
+Figure 4 Panel B,Expected SARSA,Miss Rate Mean,9.74481658692185,9.74481658692185,PASSED
+Figure 4 Panel A,Fixed Schedule,Energy Mean,21600.0,21600.0,PASSED
+Figure 4 Panel B,Fixed Schedule,Miss Rate Mean,19.505582137161085,19.505582137161085,PASSED
+Figure 4 Panel A,Proposed Adaptive DP Q-Learning,Energy Mean,18687.4,18687.4,PASSED
+Figure 4 Panel B,Proposed Adaptive DP Q-Learning,Miss Rate Mean,11.738437001594896,11.738437001594896,PASSED
+Figure 4 Panel A,"Q-Learning (DP, Fixed ε=1.0)",Energy Mean,19813.0,19813.0,PASSED
+Figure 4 Panel B,"Q-Learning (DP, Fixed ε=1.0)",Miss Rate Mean,10.494417862838917,10.494417862838917,PASSED
+Figure 4 Panel A,Q-Learning (Non-DP),Energy Mean,18273.8,18273.8,PASSED
+Figure 4 Panel B,Q-Learning (Non-DP),Miss Rate Mean,10.542264752791068,10.542264752791068,PASSED
+Figure 4 Panel A,SARSA,Energy Mean,18151.4,18151.4,PASSED
+Figure 4 Panel B,SARSA,Miss Rate Mean,10.095693779904305,10.095693779904305,PASSED
+Figure 4 Panel A,Threshold Heuristic,Energy Mean,18672.0,18672.0,PASSED
+Figure 4 Panel B,Threshold Heuristic,Miss Rate Mean,10.526315789473683,10.526315789473683,PASSED
+Figure 5 Waterfall,A: Threshold,,18672.0,18672.0,PASSED
+Figure 5 Waterfall,B: Non-DP,,17624.6,17624.6,PASSED
+Figure 5 Waterfall,C: Fixed-DP,,19094.0,19094.0,PASSED
+Figure 5 Waterfall,D: Proposed,,18687.4,18687.4,PASSED
+Supp Figure S2,Config A Sleep %,,70.97222222222223,70.97222222222223,PASSED
+Supp Figure S2,Config A Wake %,,29.02777777777778,29.02777777777778,PASSED
+Supp Figure S2,Config B Sleep %,,62.333333333333336,62.333333333333336,PASSED
+Supp Figure S2,Config B Wake %,,18.99537037037037,18.99537037037037,PASSED
+Supp Figure S2,Config C Sleep %,,56.9212962962963,56.9212962962963,PASSED
+Supp Figure S2,Config C Wake %,,22.550925925925927,22.550925925925927,PASSED
+Supp Figure S2,Config D Sleep %,,58.592592592592595,58.592592592592595,PASSED
+Supp Figure S2,Config D Wake %,,21.671296296296298,21.671296296296298,PASSED

@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebooks and checkpoints
+.ipynb_checkpoints/
+
+# NumPy arrays and Q-tables
+*.npy
+*.npz
+
+# Zip archives and backups
+*.zip
+project_backup_v1/
+results/
+images/
+phase4_6/
+phase5a/
+phase5b/
+phase7_privacy_schedule_sensitivity/
+phase8_adaptive_controller_optimization/
+
+# Ignore custom logs and diagnostic files
+logs/
+*.log
+dp_diagnostics.md
+energy_formula.md
+find_seed.py
+run_diagnostics_p45.py
+run_diagnostics_p46.py
+run_phase4.py
+run_phase5a.py
+run_phase5a_postprocess.py
+run_phase5b.py
+run_phase7.py
+run_phase8.py
+run_regression_check.py
+reviewer_feedback.txt
+POLICY_DIAGNOSTICS_SUMMARY.md
+PHASE4_SUMMARY.md
+ROOT_CAUSE_ANALYSIS.md
+extract_docx.py
+finalize_phase9_docs.py
+test_evaluation.py
+
+# Ignore legacy scratch files
+exp1_*
+exp2_*
+exp3_*
+exp4_*
+action_distribution.csv
+sleep_interval_statistics.csv
+state_visitation.csv
+table3_real_world.csv
+table4_adaptive_privacy.csv
+q_learning_model.py
+attack_model.py
+Research Paper/
+
+# Keep occupancy data
+!occupancy_data/

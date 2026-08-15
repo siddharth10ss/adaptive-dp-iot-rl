@@ -1,0 +1,7 @@
+Baseline Method,Energy Reduction (%),Miss-rate Difference (pp),Battery-life Improvement (%)
+Fixed Schedule,6.86%,-9.07 pp,+6.86%
+Threshold Heuristic,-7.74%,-0.10 pp,-7.74%
+SARSA,-10.83%,+0.33 pp,-10.83%
+Expected SARSA,-9.32%,+0.69 pp,-9.32%
+Q-Learning (Non-DP),-10.09%,-0.11 pp,-10.09%
+"Q-Learning (DP, Fixed ε=1.0)",-1.54%,-0.06 pp,-1.54%

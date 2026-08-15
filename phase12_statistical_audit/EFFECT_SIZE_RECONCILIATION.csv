@@ -1,0 +1,13 @@
+Comparison,Metric,Effect_Size_Method,Effect_Size,Definition,Previously_Reported,Difference,Status
+Config A vs Proposed (D),energy,Independent pooled Cohen's d,-0.02824935249001986,(mean_c - mean_d) / sqrt((var_c + var_d)/2),-0.02,-0.00824935249001986,Match
+Config A vs Proposed (D),energy,Paired Cohen's dz,-0.019975308709820234,mean(difference) / SD(difference),-0.02,2.469129017976593e-05,Match
+Config A vs Proposed (D),miss_rate,Independent pooled Cohen's d,-0.5515822265356707,(mean_c - mean_d) / sqrt((var_c + var_d)/2),-0.39,-0.16158222653567067,Mismatch
+Config A vs Proposed (D),miss_rate,Paired Cohen's dz,-0.3900275327653485,mean(difference) / SD(difference),-0.39,-2.7532765348503574e-05,Match
+Config B vs Proposed (D),energy,Independent pooled Cohen's d,-1.5854545149493309,(mean_c - mean_d) / sqrt((var_c + var_d)/2),-1.1,-0.4854545149493308,Mismatch
+Config B vs Proposed (D),energy,Paired Cohen's dz,-1.1048358654646282,mean(difference) / SD(difference),-1.1,-0.0048358654646281085,Match
+Config B vs Proposed (D),miss_rate,Independent pooled Cohen's d,0.7433972955768261,(mean_c - mean_d) / sqrt((var_c + var_d)/2),0.58,0.16339729557682614,Mismatch
+Config B vs Proposed (D),miss_rate,Paired Cohen's dz,0.5784594926314068,mean(difference) / SD(difference),0.58,-0.0015405073685931248,Match
+Config C vs Proposed (D),energy,Independent pooled Cohen's d,0.5626571309026017,(mean_c - mean_d) / sqrt((var_c + var_d)/2),0.52,0.0426571309026017,Mismatch
+Config C vs Proposed (D),energy,Paired Cohen's dz,0.5241500140635654,mean(difference) / SD(difference),0.52,0.00415001406356541,Match
+Config C vs Proposed (D),miss_rate,Independent pooled Cohen's d,-0.42738762760552734,(mean_c - mean_d) / sqrt((var_c + var_d)/2),-0.42,-0.007387627605527358,Match
+Config C vs Proposed (D),miss_rate,Paired Cohen's dz,-0.41862878211325716,mean(difference) / SD(difference),-0.42,0.001371217886742826,Match

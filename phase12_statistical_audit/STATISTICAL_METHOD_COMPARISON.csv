@@ -1,0 +1,13 @@
+Comparison,Metric,Test_Type,Statistic,p-value,Effect_Direction
+Config A vs Proposed (D),energy,Paired t-test,-0.1094092717349796,0.913631467802399,Candidate < Proposed
+Config A vs Proposed (D),energy,Wilcoxon signed-rank,222.0,0.829004128562979,Candidate < Proposed
+Config A vs Proposed (D),miss_rate,Paired t-test,-2.136268777436667,0.041225115856598535,Candidate < Proposed
+Config A vs Proposed (D),miss_rate,Wilcoxon signed-rank,119.0,0.03309887541655525,Candidate < Proposed
+Config B vs Proposed (D),energy,Paired t-test,-6.0514352585571975,1.3832955714884205e-06,Candidate < Proposed
+Config B vs Proposed (D),energy,Wilcoxon signed-rank,31.0,4.421919584274292e-06,Candidate < Proposed
+Config B vs Proposed (D),miss_rate,Paired t-test,3.16835312717215,0.0035973474609816416,Candidate > Proposed
+Config B vs Proposed (D),miss_rate,Wilcoxon signed-rank,73.0,0.003011703666335046,Candidate > Proposed
+Config C vs Proposed (D),energy,Paired t-test,2.870887862192648,0.007568961244006438,Candidate > Proposed
+Config C vs Proposed (D),energy,Wilcoxon signed-rank,111.0,0.012447916951272286,Candidate > Proposed
+Config C vs Proposed (D),miss_rate,Paired t-test,-2.2929242718434613,0.029293814591218405,Candidate < Proposed
+Config C vs Proposed (D),miss_rate,Wilcoxon signed-rank,114.5,0.04357555151474902,Candidate < Proposed

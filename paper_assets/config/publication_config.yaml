@@ -1,0 +1,17 @@
+dpi: 600
+font_family: Times New Roman
+font_size: 10
+figure_width:
+  single_column: 3.5
+  double_column: 7.2
+color_palette:
+  A: "#D95319"
+  B: "#0072BD"
+  C: "#EDB120"
+  D: "#77AC30"
+line_width: 2
+marker_size: 7
+export:
+  png: true
+  pdf: true
+  svg: true

@@ -1,0 +1,154 @@
+{
+  "generation_date": "2026-08-15 13:24:42",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "source_dataset": "paper_assets/source_data/master_results.csv",
+  "assets": [
+    {
+      "id": "Fig1",
+      "type": "figure",
+      "filename": "fig1_system_architecture",
+      "title": "System Architecture Diagram",
+      "is_main": true
+    },
+    {
+      "id": "Fig2",
+      "type": "figure",
+      "filename": "fig2_controller_workflow",
+      "title": "Controller Workflow Flowchart",
+      "is_main": true
+    },
+    {
+      "id": "Fig3",
+      "type": "figure",
+      "filename": "fig3_experimental_pipeline",
+      "title": "Experimental Pipeline Diagram",
+      "is_main": true
+    },
+    {
+      "id": "Fig4",
+      "type": "figure",
+      "filename": "fig4_overall_comparison",
+      "title": "Overall Performance Comparison",
+      "is_main": true
+    },
+    {
+      "id": "Fig5",
+      "type": "figure",
+      "filename": "fig5_component_contribution",
+      "title": "Ablation Study Waterfall",
+      "is_main": true
+    },
+    {
+      "id": "Fig6",
+      "type": "figure",
+      "filename": "fig6_exploration_comparison",
+      "title": "Exploration Schedule Comparison",
+      "is_main": true
+    },
+    {
+      "id": "Fig7",
+      "type": "figure",
+      "filename": "fig7_adaptive_epsilon_schedule",
+      "title": "Adaptive Privacy Schedule",
+      "is_main": true
+    },
+    {
+      "id": "Fig8",
+      "type": "figure",
+      "filename": "fig8_pareto_frontier",
+      "title": "Pareto Frontier of Energy vs. Miss Rate",
+      "is_main": true
+    },
+    {
+      "id": "FigS1",
+      "type": "figure",
+      "filename": "fig_supp1_battery_remaining",
+      "title": "Final Remaining Battery Capacity",
+      "is_main": false
+    },
+    {
+      "id": "FigS2",
+      "type": "figure",
+      "filename": "fig_supp2_action_distribution",
+      "title": "Action Selection Distribution Stack",
+      "is_main": false
+    },
+    {
+      "id": "FigS3",
+      "type": "figure",
+      "filename": "fig_supp3_sleep_interval",
+      "title": "Average Duty-Cycle Sleep Interval",
+      "is_main": false
+    },
+    {
+      "id": "FigS4",
+      "type": "figure",
+      "filename": "fig_supp4_privacy_metrics",
+      "title": "Differential Privacy Metrics Comparison",
+      "is_main": false
+    },
+    {
+      "id": "FigS5",
+      "type": "figure",
+      "filename": "fig_supp5_learning_convergence_all",
+      "title": "Rolling Training Reward Curves",
+      "is_main": false
+    },
+    {
+      "id": "TableI",
+      "type": "table",
+      "filename": "table1_rl_env_params",
+      "title": "Reinforcement Learning and Environment Parameters",
+      "is_main": true
+    },
+    {
+      "id": "TableII",
+      "type": "table",
+      "filename": "table2_experimental_parameters",
+      "title": "IoT Environment Metrics",
+      "is_main": true
+    },
+    {
+      "id": "TableIII",
+      "type": "table",
+      "filename": "table3_overall_comparison",
+      "title": "Overall Performance Summary",
+      "is_main": true
+    },
+    {
+      "id": "TableIV",
+      "type": "table",
+      "filename": "table4_statistical_significance",
+      "title": "Comparative Significance Analysis",
+      "is_main": true
+    },
+    {
+      "id": "TableV",
+      "type": "table",
+      "filename": "table5_ablation_results",
+      "title": "Ablation Isolated Metrics",
+      "is_main": true
+    },
+    {
+      "id": "TableVI",
+      "type": "table",
+      "filename": "table6_exploration_results",
+      "title": "Exploration Sensitivity Statistics",
+      "is_main": true
+    },
+    {
+      "id": "TableVII",
+      "type": "table",
+      "filename": "table7_adaptive_privacy_budget",
+      "title": "Battery-Adaptive Budget Mapping",
+      "is_main": true
+    },
+    {
+      "id": "TableSI",
+      "type": "table",
+      "filename": "table_supp1_ablation_raw",
+      "title": "Supplementary Raw Ablation Run Overview",
+      "is_main": false
+    }
+  ]
+}

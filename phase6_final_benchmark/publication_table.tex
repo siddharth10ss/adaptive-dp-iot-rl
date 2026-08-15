@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{Main Benchmark Comparison and Publication Summary}
+\label{tab:main_benchmark}
+\begin{tabular}{lcccccccc}
+\hline
+Method & DP? & $\epsilon$ Budget & Energy $\downarrow$ & Miss Rate (\%) $\downarrow$ & Battery Rem. (\%) $\uparrow$ & Reward $\uparrow$ & Train Time (s) & SRAM (Bytes) \\
+\hline
+SARSA & No & --- & 18151.4 \pm 311.2 & 10.10\% & 16.0\% & 3249.78 & 5.3 & 864 \\
+Q-Learning (Non-DP) & Yes & --- & 18273.8 \pm 412.8 & 10.54\% & 15.4\% & 3244.09 & 7.9 & 864 \\
+Expected SARSA & No & --- & 18402.0 \pm 348.6 & 9.74\% & 14.8\% & 3259.63 & 6.1 & 864 \\
+Threshold Heuristic & No & --- & 18672.0 \pm 0.0 & 10.53\% & 13.6\% & 0.00 & 0.0 & 0 \\
+Q-Learning (DP, Fixed ε=1.0) & Yes & \epsilon = 1.0 & 19813.0 \pm 841.6 & 10.49\% & 8.3\% & 2853.37 & 12.6 & 864 \\
+Proposed Adaptive DP Q-Learning & Yes & \epsilon \in \{0.5, 0.7, 0.9\} & 20117.4 \pm 725.1 & 10.43\% & 6.9\% & 2689.01 & 16.0 & 864 \\
+Fixed Schedule & No & --- & 21600.0 \pm 0.0 & 19.51\% & 0.0\% & 0.00 & 0.0 & 0 \\
+\hline
+\end{tabular}
+\end{table*}

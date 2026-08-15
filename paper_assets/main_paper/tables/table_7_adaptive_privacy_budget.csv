@@ -1,0 +1,4 @@
+Battery Range,Privacy Budget (\epsilon_t),Laplace Noise Scale (1/\epsilon_t),Privacy Level,Design Motivation
+High (>80%),1.5,0.67,Strong Privacy,Battery is full. The agent can absorb slightly noisier updates and exploration overhead without risking sensor shutdown.
+Medium (20-80%),1.7,0.59,Balanced Privacy,Baseline operation. Balanced trade-off matching fixed Differential Privacy standards.
+Low (<20%),2.2,0.45,Utility-Oriented Privacy,"Battery is low. Prioritize accurate occupancy estimation (larger ε, less noise) to avoid costly miss penalties and preserve lifetime."

@@ -1,0 +1,7 @@
+Baseline Method,Energy t-stat,Energy p-value,Wilcoxon p-value,Cohen's d (Energy),Significant? (p < 0.05)
+Fixed Schedule,11.0113,0.000000,0.000002,2.0447,YES
+Threshold Heuristic,-10.7350,0.000000,0.000002,-1.9934,YES
+SARSA,-12.9150,0.000000,0.000002,-2.3983,YES
+Expected SARSA,-10.4749,0.000000,0.000003,-1.9451,YES
+Q-Learning (Non-DP),-14.1730,0.000000,0.000002,-2.6319,YES
+"Q-Learning (DP, Fixed ε=1.0)",-1.3982,0.172654,0.280189,-0.2596,NO

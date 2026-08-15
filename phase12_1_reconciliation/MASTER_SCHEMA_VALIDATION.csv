@@ -1,0 +1,19 @@
+Column_Name,Data_Type,Null_Count,Non_Null_Count,Unique_Count,Value_Range
+phase,str,0,510,3,N/A
+config_id,str,0,510,11,N/A
+method,str,0,510,14,N/A
+seed,int64,0,510,30,"[100.000, 129.000]"
+energy,float64,0,510,259,"[16236.000, 21600.000]"
+miss_rate,float64,0,510,37,"[4.785, 24.402]"
+battery_remaining,float64,0,510,259,"[0.000, 24.833]"
+avg_sleep_interval,float64,0,510,306,"[6.941, 75.000]"
+avg_eps_greedy,float64,0,510,6,"[0.000, 0.572]"
+conv_episode,int64,0,510,26,"[0.000, 500.000]"
+sram,int64,0,510,2,"[0.000, 864.000]"
+flash,int64,0,510,5,"[0.000, 2304.000]"
+latency,float64,0,510,3,"[0.000, 1.200]"
+pct_a0,float64,180,330,108,"[48.750, 70.972]"
+pct_a1,float64,180,330,129,"[0.000, 33.194]"
+pct_a2,float64,180,330,98,"[15.417, 30.972]"
+mean_epsilon,float64,240,270,145,"[1.500, 1.762]"
+mean_noise_std,float64,360,150,32,"[0.000, 0.943]"
